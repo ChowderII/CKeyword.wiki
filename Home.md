@@ -42,4 +42,6 @@ This is the module that will contain all the formulas required for the runners t
 ##### Augmented Frequency weight 
 ![Augmented frequency weight formula](https://github.com/ChowderII/CKeyword/blob/master/media/IDAugmentedFrequency.gif)
 
-#### IDF
+### IDF
+##### Augmented Frequency weight 
+![Unary inverted weight](https://github.com/ChowderII/CKeyword/blob/master/media/IDFUnary.gif)
