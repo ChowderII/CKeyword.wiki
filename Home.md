@@ -1,21 +1,28 @@
 # CKeyword Wiki
 ## Table of Contents
 1. Table of Contents
-1. Modules
-    * Monitor
-    * BufferedIOManager
-    * WordBankManager
-    * Dispatcher
-    * Runner 
-    * MathModule
+1. [Design](#design)
+1. [Modules](#modules)
+    * [Monitor](#monitor)
+    * [BufferedIOManager](#bufferediomanager)
+    * [WordBankManager](#wordbankmanager)
+    * [Dispatcher](#dispatcher)
+    * [Runner](#runner)
+    * [MathModule](#mathmodule)
+1. [Implementation](#implementation)
+1. [Research](#research)
+1. [Results](#results)
+1. [Conclusion](#conclusion)
+
+## Design
 
 ## Modules
-* Monitor
-* BufferedIOManager
-* WordBankManager
-* Dispatcher
-* Runner
-* MathModule
+* [Monitor](#monitor)
+* [BufferedIOManager](#bufferediomanager)
+* [WordBankManager](#wordbankmanager)
+* [Dispatcher](#dispatcher)
+* [Runner](#runner)
+* [MathModule](#mathmodule)
 
 ### Monitor
 This module is the one running on top of everything else. It communicates with the other modules to start/stop them while talking to the user and giving it useful information.
@@ -59,3 +66,8 @@ This is the module that will contain all the formulas required for the runners t
 ![Unary inverted weight](https://github.com/ChowderII/CKeyword/blob/master/media/IDFProbabilistic.gif)
 
 Where d is the document, D is the set of documents, N is the number of documents, nt is the amount of documents that contain the term t.
+
+## Implementation
+## Research
+## Results
+## Conclusion
