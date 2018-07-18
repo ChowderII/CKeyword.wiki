@@ -57,3 +57,5 @@ This is the module that will contain all the formulas required for the runners t
 ![Unary inverted weight](https://github.com/ChowderII/CKeyword/blob/master/media/IDFMax.gif)
 ##### Probabilistic Inverted Document Frequency weight 
 ![Unary inverted weight](https://github.com/ChowderII/CKeyword/blob/master/media/IDFProbabilistic.gif)
+
+Where d is the document, D is the set of documents, N is the number of documents, nt is the amount of documents that contain the term t.
