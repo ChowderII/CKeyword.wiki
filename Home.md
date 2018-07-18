@@ -15,6 +15,13 @@
 1. [Conclusion](#conclusion)
 
 ## Design
+The keyword extractor is comprised of a various modules working together to offer different functionalities. The extractor must be able gather the different text corpora from Infobase. 
+
+For that, it will need to import and manage a stream of Input and Output (I/O) of data. The input data will come from a CSV file and be prepared in such a way to make it accessible by other modules of the program. 
+
+These documents are going to be contained in a collection of `struct` to allow easy access by the program. The `struct` will not only contain the corpus of a given page, but a unique identifier and a word hashmap. 
+
+The hashmap will be used to contain all unique words from a given corpus. We use a hasmap to dramatically increase the lookup time of words since most of our time will be spent looking for words in the corpus and the word list (hashmap in this case). 
 
 ## Modules
 * [Monitor](#monitor)
