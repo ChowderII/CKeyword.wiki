@@ -21,6 +21,12 @@ To gather the corpora, the extractor will import and manage a stream of Input an
 
 The word hashmap will contain all unique words from a an individual page's corpus. Since most of our time will be spent looking for words in the corpus and the word list, a hashmap will be used to dramatically decrease the lookup time of words. 
 
+Since there will be a vast number of documents and words to analyze, a system of _runners_ will be created. These runners are going to execute in their own threads and accomplish work together in parallel. This approach will also dramatically decrease the execution time of the program by allowing multiple documents to analyzed in parallel.
+
+To properly coordinate and manage the runners or threads, a Dispatcher will be created. It's role is to ensure the threads are working at the highest count possible and to assign these threads the proper task. Therefore, the dispatcher will need access to various resources across the program.
+
+The module responsible for user/program interaction is the Monitor. It's role is to ensure the user can give proper commands and receive clear status update to and from the program respectively.
+
 ## Modules
 * [Monitor](#monitor)
 * [BufferedIOManager](#bufferediomanager)
