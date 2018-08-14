@@ -8,6 +8,7 @@
     * [WordBankManager](#wordbankmanager)
     * [Dispatcher](#dispatcher)
     * [Runner](#runner)
+    * [Tokenizer](#tokenizer)
     * [MathModule](#mathmodule)
 1. [Implementation](#implementation)
 1. [Research](#research)
@@ -33,6 +34,7 @@ The module responsible for user/program interaction is the Monitor. It's role is
 * [WordBankManager](#wordbankmanager)
 * [Dispatcher](#dispatcher)
 * [Runner](#runner)
+* [Tokenizer](#tokenizer)
 * [MathModule](#mathmodule)
 
 ### Monitor
@@ -49,6 +51,9 @@ The Dispatcher is the module who will manage the runners. It will make sure the 
 
 ### Runner
 Runner is the thread module. Being managed by the Dispatcher, runners are created to calculate the proper keyword for a given corpus or calculate the IDF of a word within the whole set of documents. As soon as they are done, they write their value to either the WordBank or the IOManager's buffer and terminate themselves. 
+
+### Tokenizer
+The tokenizer module will ensure the words of the corpus are separated individually. That way the program can make the distinction between the different words and can then begin the keyword extraction process on the corpus. Words are organized in a list of `struct`. Each of these structures will have 4 elements, the word itself, a list of all the IDs of the documents this word can be found in, the word's IDF score and the size of the word.
 
 ### MathModule
 This is the module that will contain all the formulas required for the runners to perform their calculations. Formulas are separated in two categories *TF* for Term Frequency and *IDF* for Inverse Document Frequency:
